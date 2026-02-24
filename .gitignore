@@ -1,3 +1,6 @@
+# ProPainter (clone local, nao versionado)
+propainter/
+
 # Ambiente Python
 venv/
 __pycache__/
