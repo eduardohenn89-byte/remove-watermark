@@ -1,0 +1,29 @@
+# Ambiente Python
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+
+# Arquivos temporários do processamento
+*.tmp
+temp_frames/
+
+# Modelos e pesos do ProPainter (grandes demais para git)
+propainter/weights/*.pth
+propainter/weights/*.pkl
+
+# Vídeos de teste (não commitar)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
